@@ -22,6 +22,16 @@ jobs:
       - name: Build CLI executable
         run: swift build --package-path Packages/IPAPatcherCore --product ipa-patcher-cli
 
+      - name: Build macOS App
+        run: |
+          xcodebuild \
+            -project ArknightsPatcher.xcodeproj \
+            -scheme ArknightsPatcherMac \
+            -configuration Release \
+            -destination 'platform=macOS' \
+            CODE_SIGNING_ALLOWED=NO \
+            build
+
       - name: Build unsigned iOS App
         run: |
           xcodebuild \

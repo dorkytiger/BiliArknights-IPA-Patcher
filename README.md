@@ -66,6 +66,31 @@
 
 ---
 
+## macOS 版
+
+同一套补丁引擎现在有原生 macOS App：在 Mac 上选择或拖入砸壳 IPA，直接生成 B 服 IPA，再用 **SideStore / TrollStore** 安装到 iPhone —— 不需要在手机上导出，也不用把 2.8 GB 的包再搬回电脑。
+
+**构建**
+
+```bash
+# 1. 恢复内置补丁底座（闭源载体不入库，从官方未签名包提取并按锁定哈希校验）
+scripts/prepare-kit.sh ~/Downloads/ArknightsPatcher-1.2.1-build19-unsigned.ipa
+
+# 2. 构建并打包到 dist/
+scripts/build-mac-app.sh
+open dist/ArknightsPatcher.app
+
+# 可选：macOS 侧单测（状态机迁移 + 输入校验）
+xcodebuild -project ArknightsPatcher.xcodeproj -scheme ArknightsPatcherMac \
+  -destination 'platform=macOS' test
+```
+
+**使用**：拖入 IPA，或用「文件 → 选择砸壳 IPA…」（⌘O）选包 → 确认保存位置 → 等待十几秒 → 点「在 Finder 中显示」拿到 `Arknights-<版本>-b<构建>-bili-unsigned.ipa` → 用 SideStore 安装。
+
+**说明**：App 为 ad-hoc 签名、未公证，首次打开若被 Gatekeeper 拦截请右键「打开」；打包全程离线。设计取舍、状态机与验收记录见 [docs/MACOS_APP_PLAN.md](docs/MACOS_APP_PLAN.md)。
+
+---
+
 ## v1.2.1 更新亮点
 
 - **补全 `SDKMeta` 实例大小必检（fail-closed）**：`verifySDKMetaLayout` 在读不到 `U8.SDK.SDKMeta` 的编译期 `instance_size` 时不再放行兼容，与宿主其他结构体保持一致并在单测中覆盖拦截场景。

@@ -6,6 +6,26 @@
 
 ---
 
+## 实施状态（2026-12-02）
+
+| 里程碑 | 状态 | 验收证据 |
+| --- | --- | --- |
+| M0 基线整理 | 完成 | `scripts/prepare-kit.sh` 幂等且 fail-closed；实测产物（2.8 GB 包与 `.cache/`）已清理 |
+| M1 工程骨架 | 完成 | macOS target 构建通过、启动截图、图标与跨平台语义色 |
+| M2 管线接入 | 完成 | 2.8.01/Build 84 真包 20.8 s 出包 2.84 GB；4712/4714 条目与 CLI 产物 CRC 相同 |
+| M3 UI 完成 | 完成 | 空态/进行中/成功/失败/取消五态，深色模式实机截图 |
+| M4 交付 | 完成 | `scripts/build-mac-app.sh`、README、`dist/ArknightsPatcher.app` |
+
+执行期偏差（均已在正文记录）：
+
+1. **不启用 App Sandbox**（ADR-004 已改写）：核心动作是读写用户指定路径的 GB 级文件，v1 仅 ad-hoc 本地分发。
+2. **取消 `AwaitingDestination` 暂停**：保存目录在开始前确定（默认源文件所在目录），并发模型因此简化为"一条直线 + 一次等待"。
+3. **产物字节级不完全确定**：`Info.plist` 与 `ABRuntimeProfile.plist` 由 `PropertyListSerialization` 序列化 Swift 字典，字典迭代顺序随进程变化，导致二进制 plist 对象顺序不同（语义一致；其余 4712 个条目 CRC 完全相同）。这是引擎既有行为，App 层不做补偿。
+4. **取消路径的 UI 端到端未自动化**：引擎侧有 `testCancellationCleansUpPartialFile`，状态迁移有单测；macOS 菜单快捷键的自动化注入未成功，留待人工点一次确认。
+5. **浅色模式、最小窗口尺寸**未实机截图验证（语义色与 minWidth/minHeight 已按系统能力实现）。
+
+---
+
 ## 0. 目标与范围
 
 ### 0.1 用户目标（唯一验收口径）

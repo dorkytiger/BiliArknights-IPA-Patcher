@@ -18,7 +18,8 @@ dist/
 # Closed-source third-party SDK carrier payload (excluded from source repository)
 Packages/IPAPatcherCore/Sources/IPAPatcherCore/Resources/Kits/*/payload.zip
 
-# 本地构建缓存（swift build 重定向的 CLANG_MODULE_CACHE_PATH）
+# 本地构建缓存（swift build / xcodebuild 产物与模块缓存）
+.build/
 .cache/
 
 # macOS 分发包
