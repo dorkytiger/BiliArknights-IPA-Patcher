@@ -8,13 +8,26 @@
 
 /* Begin PBXBuildFile section */
 		0797EB68FDF4726326D93BEA /* AppTheme.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0817339E77644FEE322E37C1 /* AppTheme.swift */; };
+		07BF4751A1FCE0A40F600BA3 /* PatchPhaseTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 75F1033BB5FBAB15BB311409 /* PatchPhaseTests.swift */; };
+		0C7E653E41E9BCC760AF1845 /* SystemActions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0995B4D572E403B00B5C3BC2 /* SystemActions.swift */; };
 		0F917D4CE8F02B7B0A453076 /* HeroActionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9E5B2CC392D471159F153A53 /* HeroActionCard.swift */; };
 		1F0A9268CD405B44025D421D /* TempWorkspaceManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAC3BFB8530E63C8C1BFADAC /* TempWorkspaceManager.swift */; };
+		242190F2F7B774520585EAFE /* DiskProbe.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3CB41E291FC846884A185F2F /* DiskProbe.swift */; };
 		2E1567ADC9589E4FB89F4BB0 /* SystemDocumentExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2965983E5D9A94C84336133 /* SystemDocumentExporter.swift */; };
 		2EF6B8B92950AD15EF6459C2 /* MacRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1E4C2BF2FBEF54B570114D1B /* MacRootView.swift */; };
+		330AFE0648CE69206BA2C7F9 /* IPAPatcherCore in Frameworks */ = {isa = PBXBuildFile; productRef = E7C818F4597BB8B46F973859 /* IPAPatcherCore */; };
+		35684E8576636EBA74D0ECFA /* MacResultCards.swift in Sources */ = {isa = PBXBuildFile; fileRef = C48F4206D7E3C6C14C8945B1 /* MacResultCards.swift */; };
+		3BE51E0288713AA53FD32915 /* MacProgressCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = ADD34795AF7EEB1D64EA88E2 /* MacProgressCard.swift */; };
+		3F2A80B598FA4434A0B193C0 /* PatchPhase.swift in Sources */ = {isa = PBXBuildFile; fileRef = CC23A265C1A603C984F21124 /* PatchPhase.swift */; };
 		628413AAB8BCF95279D25BFC /* PatchSessionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2771D6B6CE07C9CA68BDB43F /* PatchSessionState.swift */; };
+		6CA2EB4057BF50B6DF7DAA09 /* PatchJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 669BB4E94FF32EC06219B93C /* PatchJob.swift */; };
+		6D8B8D5738ABE942896B9602 /* PatchRunner.swift in Sources */ = {isa = PBXBuildFile; fileRef = 45E736E9DA014E4C732FB94D /* PatchRunner.swift */; };
+		7B5FD76490B844074D5A3384 /* IPAInputValidator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E90D2B8C32D214401FC3AD8 /* IPAInputValidator.swift */; };
 		7DB13B55A3A0F076824DFC5C /* QuickGuideSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = 826AB6973EBE8C79F2BBCCBE /* QuickGuideSheet.swift */; };
 		7E714D17F5CAC30C69BF285E /* PipelineProgressCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 08659889F6B4B0E6BF731198 /* PipelineProgressCard.swift */; };
+		7F6D838861033584B996036B /* IPAInputValidatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ADFF79AE33044DA030BD4E9 /* IPAInputValidatorTests.swift */; };
+		839E51739BD1EC56A596D21B /* FilePanels.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAA6049B5F30CA32E4932B22 /* FilePanels.swift */; };
+		8A339F459F7E88C508A77DD5 /* Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 21B4C2F4FEE17FF08FCDFEB1 /* Diagnostics.swift */; };
 		918BCB32FAE9C9EE5433FC4C /* StorageStatusCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A4BF388D5EF77A4CC6242F58 /* StorageStatusCard.swift */; };
 		9A10155C26FA5292D0153277 /* PatchPipelineViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 89F1ED4026F8CF9CFF2708A6 /* PatchPipelineViewModel.swift */; };
 		9E841AE1D0A2AD76191A9E59 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F15D94ABC59DCB8C6EEAE7D7 /* ContentView.swift */; };
@@ -29,36 +42,63 @@
 		C8B991CD1716C50D131A04D0 /* MismatchListCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F70F3A342037B99A39C5920 /* MismatchListCard.swift */; };
 		CB01203BD01040DE1C67F079 /* ExportReadyCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6E03EA61EE4B7EB726321832 /* ExportReadyCard.swift */; };
 		D7E7ABDEAD30E2573ABB34E2 /* PatchOptionsCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 200BF4C4857D77652EB86443 /* PatchOptionsCard.swift */; };
+		DC9B4E8C6AA95C2D0F9B6D60 /* MacDropCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C2920751360A37434E3B0EB /* MacDropCard.swift */; };
 		E7B3565E79A6A5CF26516BC6 /* ArknightsPatcherMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8B47AD654CA9CF97C389971 /* ArknightsPatcherMacApp.swift */; };
 		E9738C3B9A0C533B630DC209 /* ArknightsPatcherApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2F470A51BE136ACE3865BE7 /* ArknightsPatcherApp.swift */; };
+		EDA5142053B1B2911074B5C6 /* PatchCoordinator.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE797CD07AFF05397202F384 /* PatchCoordinator.swift */; };
 /* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		639476C27B98BC5352964F89 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA5DF60F0D04CA863FC228BC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 5CFE68E64F4654334F8304D3;
+			remoteInfo = ArknightsPatcherMac;
+		};
+/* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
 		0817339E77644FEE322E37C1 /* AppTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppTheme.swift; sourceTree = "<group>"; };
 		08659889F6B4B0E6BF731198 /* PipelineProgressCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PipelineProgressCard.swift; sourceTree = "<group>"; };
+		0995B4D572E403B00B5C3BC2 /* SystemActions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemActions.swift; sourceTree = "<group>"; };
 		1E4C2BF2FBEF54B570114D1B /* MacRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacRootView.swift; sourceTree = "<group>"; };
 		200BF4C4857D77652EB86443 /* PatchOptionsCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatchOptionsCard.swift; sourceTree = "<group>"; };
+		21B4C2F4FEE17FF08FCDFEB1 /* Diagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Diagnostics.swift; sourceTree = "<group>"; };
 		2771D6B6CE07C9CA68BDB43F /* PatchSessionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatchSessionState.swift; sourceTree = "<group>"; };
+		2E90D2B8C32D214401FC3AD8 /* IPAInputValidator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPAInputValidator.swift; sourceTree = "<group>"; };
 		399FB2607E7CAC65B9D8673C /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		3CB41E291FC846884A185F2F /* DiskProbe.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiskProbe.swift; sourceTree = "<group>"; };
+		45E736E9DA014E4C732FB94D /* PatchRunner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatchRunner.swift; sourceTree = "<group>"; };
 		52B8D1470D7B90AE002E474E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		61EB4803DF190C9840CEDD6B /* IPAPatcherCore */ = {isa = PBXFileReference; lastKnownFileType = folder; name = IPAPatcherCore; path = Packages/IPAPatcherCore; sourceTree = SOURCE_ROOT; };
 		630778D4796A7FEAB06652B5 /* ArknightsPatcher.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ArknightsPatcher.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		669BB4E94FF32EC06219B93C /* PatchJob.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatchJob.swift; sourceTree = "<group>"; };
 		6E03EA61EE4B7EB726321832 /* ExportReadyCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExportReadyCard.swift; sourceTree = "<group>"; };
+		75F1033BB5FBAB15BB311409 /* PatchPhaseTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatchPhaseTests.swift; sourceTree = "<group>"; };
+		7C2920751360A37434E3B0EB /* MacDropCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacDropCard.swift; sourceTree = "<group>"; };
 		813FC894F55DD8CA5E01B29C /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		826AB6973EBE8C79F2BBCCBE /* QuickGuideSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = QuickGuideSheet.swift; sourceTree = "<group>"; };
 		89D80C33F5F7FABC7C6CF628 /* HostMetadataCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HostMetadataCard.swift; sourceTree = "<group>"; };
 		89F1ED4026F8CF9CFF2708A6 /* PatchPipelineViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatchPipelineViewModel.swift; sourceTree = "<group>"; };
 		8F70F3A342037B99A39C5920 /* MismatchListCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MismatchListCard.swift; sourceTree = "<group>"; };
 		90BFACB79EBA07E3963745C8 /* MacAppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacAppDelegate.swift; sourceTree = "<group>"; };
+		9ADFF79AE33044DA030BD4E9 /* IPAInputValidatorTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPAInputValidatorTests.swift; sourceTree = "<group>"; };
 		9E5B2CC392D471159F153A53 /* HeroActionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HeroActionCard.swift; sourceTree = "<group>"; };
 		A4BF388D5EF77A4CC6242F58 /* StorageStatusCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StorageStatusCard.swift; sourceTree = "<group>"; };
+		ADD34795AF7EEB1D64EA88E2 /* MacProgressCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacProgressCard.swift; sourceTree = "<group>"; };
+		AE797CD07AFF05397202F384 /* PatchCoordinator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatchCoordinator.swift; sourceTree = "<group>"; };
 		B5CFC30322A366029AD865A1 /* KitHealthMonitor.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KitHealthMonitor.swift; sourceTree = "<group>"; };
 		B8B47AD654CA9CF97C389971 /* ArknightsPatcherMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArknightsPatcherMacApp.swift; sourceTree = "<group>"; };
 		BAC3BFB8530E63C8C1BFADAC /* TempWorkspaceManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TempWorkspaceManager.swift; sourceTree = "<group>"; };
+		C48F4206D7E3C6C14C8945B1 /* MacResultCards.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacResultCards.swift; sourceTree = "<group>"; };
+		CAA6049B5F30CA32E4932B22 /* FilePanels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FilePanels.swift; sourceTree = "<group>"; };
+		CC23A265C1A603C984F21124 /* PatchPhase.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PatchPhase.swift; sourceTree = "<group>"; };
 		E2965983E5D9A94C84336133 /* SystemDocumentExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SystemDocumentExporter.swift; sourceTree = "<group>"; };
 		E2F470A51BE136ACE3865BE7 /* ArknightsPatcherApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArknightsPatcherApp.swift; sourceTree = "<group>"; };
 		EAC37DDF311E3A9D5DF36601 /* ArknightsPatcherMac.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ArknightsPatcherMac.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		F15D94ABC59DCB8C6EEAE7D7 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		F5DF53F8635C31B38DC6F4C8 /* ArknightsPatcherMacTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ArknightsPatcherMacTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -67,6 +107,14 @@
 			buildActionMask = 2147483647;
 			files = (
 				B07FC6AFDD01E482157A000C /* IPAPatcherCore in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		483DE6598D701A14B9119DB6 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				330AFE0648CE69206BA2C7F9 /* IPAPatcherCore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -86,6 +134,7 @@
 			children = (
 				84295DBC274BB55E937E525E /* App */,
 				D811311625BD6BB9314D521B /* Mac */,
+				3F65EC4C0125C03CCFD0AB43 /* MacTests */,
 				5EE0597C005044155535C852 /* Packages */,
 				465FA6921E29B82F513AB13B /* Products */,
 			);
@@ -98,6 +147,18 @@
 				BAC3BFB8530E63C8C1BFADAC /* TempWorkspaceManager.swift */,
 			);
 			path = Services;
+			sourceTree = "<group>";
+		};
+		1C421B63876EE3655C7A832C /* Platform */ = {
+			isa = PBXGroup;
+			children = (
+				21B4C2F4FEE17FF08FCDFEB1 /* Diagnostics.swift */,
+				3CB41E291FC846884A185F2F /* DiskProbe.swift */,
+				CAA6049B5F30CA32E4932B22 /* FilePanels.swift */,
+				2E90D2B8C32D214401FC3AD8 /* IPAInputValidator.swift */,
+				0995B4D572E403B00B5C3BC2 /* SystemActions.swift */,
+			);
+			path = Platform;
 			sourceTree = "<group>";
 		};
 		1E9553E1F195C335087AB064 /* Components */ = {
@@ -127,6 +188,10 @@
 			isa = PBXGroup;
 			children = (
 				B5CFC30322A366029AD865A1 /* KitHealthMonitor.swift */,
+				AE797CD07AFF05397202F384 /* PatchCoordinator.swift */,
+				669BB4E94FF32EC06219B93C /* PatchJob.swift */,
+				CC23A265C1A603C984F21124 /* PatchPhase.swift */,
+				45E736E9DA014E4C732FB94D /* PatchRunner.swift */,
 			);
 			path = Application;
 			sourceTree = "<group>";
@@ -142,11 +207,21 @@
 			path = Views;
 			sourceTree = "<group>";
 		};
+		3F65EC4C0125C03CCFD0AB43 /* MacTests */ = {
+			isa = PBXGroup;
+			children = (
+				9ADFF79AE33044DA030BD4E9 /* IPAInputValidatorTests.swift */,
+				75F1033BB5FBAB15BB311409 /* PatchPhaseTests.swift */,
+			);
+			path = MacTests;
+			sourceTree = "<group>";
+		};
 		465FA6921E29B82F513AB13B /* Products */ = {
 			isa = PBXGroup;
 			children = (
 				630778D4796A7FEAB06652B5 /* ArknightsPatcher.app */,
 				EAC37DDF311E3A9D5DF36601 /* ArknightsPatcherMac.app */,
+				F5DF53F8635C31B38DC6F4C8 /* ArknightsPatcherMacTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -196,11 +271,22 @@
 			path = Resources;
 			sourceTree = "<group>";
 		};
+		CD60FB66DA6F3970994D801C /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				7C2920751360A37434E3B0EB /* MacDropCard.swift */,
+				ADD34795AF7EEB1D64EA88E2 /* MacProgressCard.swift */,
+				C48F4206D7E3C6C14C8945B1 /* MacResultCards.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
 		D811311625BD6BB9314D521B /* Mac */ = {
 			isa = PBXGroup;
 			children = (
 				E2D2AC9142237BD98260741B /* App */,
 				29E0058A090EAD8690777F5D /* Application */,
+				1C421B63876EE3655C7A832C /* Platform */,
 				B8403282C32C0104A2061EF0 /* Resources */,
 				E6566B25218635ACE536EE00 /* UI */,
 			);
@@ -220,6 +306,7 @@
 			isa = PBXGroup;
 			children = (
 				1E4C2BF2FBEF54B570114D1B /* MacRootView.swift */,
+				CD60FB66DA6F3970994D801C /* Components */,
 			);
 			path = UI;
 			sourceTree = "<group>";
@@ -267,6 +354,26 @@
 			productReference = 630778D4796A7FEAB06652B5 /* ArknightsPatcher.app */;
 			productType = "com.apple.product-type.application";
 		};
+		FEDCDFDA9951FD078D266876 /* ArknightsPatcherMacTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7F6B5209320076A1B40464EF /* Build configuration list for PBXNativeTarget "ArknightsPatcherMacTests" */;
+			buildPhases = (
+				9AA501AD0BEB572A0A3324B3 /* Sources */,
+				483DE6598D701A14B9119DB6 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				09808AAF534DB6EDE5439CA6 /* PBXTargetDependency */,
+			);
+			name = ArknightsPatcherMacTests;
+			packageProductDependencies = (
+				E7C818F4597BB8B46F973859 /* IPAPatcherCore */,
+			);
+			productName = ArknightsPatcherMacTests;
+			productReference = F5DF53F8635C31B38DC6F4C8 /* ArknightsPatcherMacTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
@@ -281,6 +388,10 @@
 						ProvisioningStyle = Manual;
 					};
 					B2A2C1CEAE9B2FE7A98C5424 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Automatic;
+					};
+					FEDCDFDA9951FD078D266876 = {
 						DevelopmentTeam = "";
 						ProvisioningStyle = Automatic;
 					};
@@ -305,6 +416,7 @@
 			targets = (
 				B2A2C1CEAE9B2FE7A98C5424 /* ArknightsPatcher */,
 				5CFE68E64F4654334F8304D3 /* ArknightsPatcherMac */,
+				FEDCDFDA9951FD078D266876 /* ArknightsPatcherMacTests */,
 			);
 		};
 /* End PBXProject section */
@@ -335,9 +447,21 @@
 			files = (
 				0797EB68FDF4726326D93BEA /* AppTheme.swift in Sources */,
 				E7B3565E79A6A5CF26516BC6 /* ArknightsPatcherMacApp.swift in Sources */,
+				8A339F459F7E88C508A77DD5 /* Diagnostics.swift in Sources */,
+				242190F2F7B774520585EAFE /* DiskProbe.swift in Sources */,
+				839E51739BD1EC56A596D21B /* FilePanels.swift in Sources */,
+				7B5FD76490B844074D5A3384 /* IPAInputValidator.swift in Sources */,
 				B5ABB18073433521D4984C34 /* KitHealthMonitor.swift in Sources */,
 				C1176A2496F65BDEBEA5B932 /* MacAppDelegate.swift in Sources */,
+				DC9B4E8C6AA95C2D0F9B6D60 /* MacDropCard.swift in Sources */,
+				3BE51E0288713AA53FD32915 /* MacProgressCard.swift in Sources */,
+				35684E8576636EBA74D0ECFA /* MacResultCards.swift in Sources */,
 				2EF6B8B92950AD15EF6459C2 /* MacRootView.swift in Sources */,
+				EDA5142053B1B2911074B5C6 /* PatchCoordinator.swift in Sources */,
+				6CA2EB4057BF50B6DF7DAA09 /* PatchJob.swift in Sources */,
+				3F2A80B598FA4434A0B193C0 /* PatchPhase.swift in Sources */,
+				6D8B8D5738ABE942896B9602 /* PatchRunner.swift in Sources */,
+				0C7E653E41E9BCC760AF1845 /* SystemActions.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -363,9 +487,45 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		9AA501AD0BEB572A0A3324B3 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				7F6D838861033584B996036B /* IPAInputValidatorTests.swift in Sources */,
+				07BF4751A1FCE0A40F600BA3 /* PatchPhaseTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
+/* Begin PBXTargetDependency section */
+		09808AAF534DB6EDE5439CA6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 5CFE68E64F4654334F8304D3 /* ArknightsPatcherMac */;
+			targetProxy = 639476C27B98BC5352964F89 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
 /* Begin XCBuildConfiguration section */
+		117F4A39F4F0FECE5A45B9BC /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.biios.arknights-patcher.mac.tests";
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ArknightsPatcher.app/Contents/MacOS/ArknightsPatcher";
+			};
+			name = Release;
+		};
 		13B587DA522079181F092FCD /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -589,6 +749,25 @@
 			};
 			name = Release;
 		};
+		B8161058C1F883292A1D1A34 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.biios.arknights-patcher.mac.tests";
+				SDKROOT = macosx;
+				SWIFT_STRICT_CONCURRENCY = complete;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ArknightsPatcher.app/Contents/MacOS/ArknightsPatcher";
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -597,6 +776,15 @@
 			buildConfigurations = (
 				9534F4F76FF090C1F57B3222 /* Debug */,
 				437DAEA7E17FA99171B64271 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		7F6B5209320076A1B40464EF /* Build configuration list for PBXNativeTarget "ArknightsPatcherMacTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B8161058C1F883292A1D1A34 /* Debug */,
+				117F4A39F4F0FECE5A45B9BC /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
@@ -630,6 +818,10 @@
 
 /* Begin XCSwiftPackageProductDependency section */
 		4AA3F8483BD4A50CA3A6DF7D /* IPAPatcherCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = IPAPatcherCore;
+		};
+		E7C818F4597BB8B46F973859 /* IPAPatcherCore */ = {
 			isa = XCSwiftPackageProductDependency;
 			productName = IPAPatcherCore;
 		};

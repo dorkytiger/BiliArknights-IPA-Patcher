@@ -1,19 +1,58 @@
 import IPAPatcherCore
 import SwiftUI
 
-/// 主窗口根视图（M1 骨架版）。
+/// 主窗口内容：根据 `PatchPhase` 切换五种状态卡片。
 ///
-/// 结构：顶部品牌卡 → 主体区域 → 底部版本信息。
-/// 主体在 M3 会替换为：拖放区 / 选项 / 进度 / 结果 / 失败 五种状态卡片。
+/// 三态齐备：进行中 / 成功 / 失败；另有取消态与空态（idle）。
 struct MacRootView: View {
+    @EnvironmentObject private var coordinator: PatchCoordinator
     @EnvironmentObject private var kitHealth: KitHealthMonitor
 
     var body: some View {
         VStack(spacing: 0) {
             ScrollView {
                 VStack(spacing: 14) {
-                    headerCard
-                    placeholderCard
+                    if let notice = coordinator.notice {
+                        MacNoticeBanner(text: notice) { coordinator.dismissNotice() }
+                    }
+
+                    MacHeaderCard(kitHealth: kitHealth.health)
+
+                    switch coordinator.phase {
+                    case .idle:
+                        MacDropCard(
+                            applyBiliIcons: $coordinator.applyBiliIcons,
+                            destination: coordinator.destinationDirectory,
+                            isEnabled: kitIsReady,
+                            onChooseSource: { coordinator.chooseSource() },
+                            onChangeDestination: { coordinator.changeDestination() },
+                            onDrop: { coordinator.start(with: $0) }
+                        )
+
+                    case .running(let running):
+                        MacProgressCard(
+                            running: running,
+                            onCancel: { coordinator.cancel() }
+                        )
+
+                    case .finished(let commit):
+                        MacResultCard(
+                            commit: commit,
+                            onReveal: { coordinator.revealOutput() },
+                            onReset: { coordinator.reset() }
+                        )
+
+                    case .failed(let failure):
+                        MacFailureCard(
+                            failure: failure,
+                            onRetry: { coordinator.reset(); coordinator.chooseSource() },
+                            onReset: { coordinator.reset() },
+                            onCopyDiagnostics: { SystemActions.copy(MacDiagnosticsReport.text(for: failure)) }
+                        )
+
+                    case .cancelled(let fileName):
+                        MacCancelledCard(fileName: fileName) { coordinator.reset() }
+                    }
                 }
                 .padding(.horizontal, 20)
                 .padding(.top, 18)
@@ -21,12 +60,22 @@ struct MacRootView: View {
                 .frame(maxWidth: .infinity)
             }
 
-            footer
+            MacFooter()
         }
         .background(AppBackgroundView())
     }
 
-    private var headerCard: some View {
+    private var kitIsReady: Bool {
+        if case .ready = kitHealth.health { return true }
+        return false
+    }
+}
+
+/// 顶部品牌卡：标题、离线说明、内置组件健康状态。
+struct MacHeaderCard: View {
+    let kitHealth: KitHealth
+
+    var body: some View {
         VStack(alignment: .leading, spacing: 16) {
             HStack(alignment: .center, spacing: 14) {
                 RhodesEmblemIcon(size: 54)
@@ -50,7 +99,7 @@ struct MacRootView: View {
 
     private var kitStatusRow: some View {
         HStack(spacing: 8) {
-            switch kitHealth.health {
+            switch kitHealth {
             case .checking:
                 ProgressView()
                     .controlSize(.mini)
@@ -78,41 +127,81 @@ struct MacRootView: View {
                 .fill(Color.appTertiaryFill)
         )
     }
+}
 
-    private var placeholderCard: some View {
-        VStack(spacing: 10) {
-            Image(systemName: "shippingbox")
-                .font(.system(size: 30, weight: .light))
-                .foregroundStyle(AppTheme.brandCyan)
-            Text("打包界面接入中")
-                .font(.headline)
-            Text("拖放或选择砸壳 IPA 的入口将在下一阶段接入。")
+/// 一次性提示条（例如"当前任务进行中"）。
+struct MacNoticeBanner: View {
+    let text: String
+    let onDismiss: () -> Void
+
+    var body: some View {
+        HStack(alignment: .top, spacing: 9) {
+            Image(systemName: "info.circle.fill")
+                .foregroundStyle(.orange)
+                .padding(.top, 1)
+            Text(text)
                 .font(.caption)
-                .foregroundStyle(.secondary)
+                .fixedSize(horizontal: false, vertical: true)
+            Spacer(minLength: 4)
+            Button(action: onDismiss) {
+                Image(systemName: "xmark.circle.fill")
+                    .foregroundStyle(.secondary)
+            }
+            .buttonStyle(.plain)
+            .accessibilityLabel("关闭提示")
         }
-        .frame(maxWidth: .infinity)
-        .padding(.vertical, 44)
-        .appCard(cornerRadius: 22)
+        .padding(12)
+        .background(
+            RoundedRectangle(cornerRadius: 13, style: .continuous)
+                .fill(Color.orange.opacity(0.14))
+        )
     }
+}
 
-    private var footer: some View {
+/// 底部版本与提示。
+struct MacFooter: View {
+    var body: some View {
         HStack(spacing: 10) {
-            Text("v\(Self.appVersion) (Build \(Self.appBuild))")
+            Text("v\(MacAppInfo.version) (Build \(MacAppInfo.build))")
                 .monospacedDigit()
             Spacer()
-            Text("仅支持已砸壳 IPA")
+            Text("仅支持已砸壳 IPA · 出包后用 SideStore 等工具安装")
         }
         .font(.caption2)
         .foregroundStyle(.tertiary)
         .padding(.horizontal, 22)
         .padding(.vertical, 12)
     }
+}
 
-    private static var appVersion: String {
+enum MacAppInfo {
+    static var version: String {
         Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? "—"
     }
 
-    private static var appBuild: String {
+    static var build: String {
         Bundle.main.object(forInfoDictionaryKey: "CFBundleVersion") as? String ?? "—"
+    }
+}
+
+/// 失败卡"复制诊断信息"的文本组装（不含用户完整路径与文件内容）。
+enum MacDiagnosticsReport {
+    static func text(for failure: PatchFailure) -> String {
+        var lines: [String] = [
+            "ArknightsPatcher macOS \(MacAppInfo.version) (Build \(MacAppInfo.build))",
+            "系统：\(ProcessInfo.processInfo.operatingSystemVersionString)",
+            "文件：\(failure.fileName)",
+            "标题：\(failure.title)",
+            "原因：\(failure.message)"
+        ]
+        if let host = failure.host {
+            lines.append("宿主：\(host.bundleID) \(host.version)(\(host.build))")
+        }
+        if !failure.mismatches.isEmpty {
+            lines.append("不兼容项：")
+            lines.append(contentsOf: failure.mismatches.map { "  - \($0)" })
+        }
+        lines.append("详情：\(failure.detail)")
+        return lines.joined(separator: "\n")
     }
 }

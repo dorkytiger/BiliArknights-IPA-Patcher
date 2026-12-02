@@ -110,6 +110,23 @@ targets:
     dependencies:
       - package: IPAPatcherCore
         product: IPAPatcherCore
+  ArknightsPatcherMacTests:
+    type: bundle.unit-test
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: MacTests
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.biios.arknights-patcher.mac.tests
+        GENERATE_INFOPLIST_FILE: YES
+        SWIFT_STRICT_CONCURRENCY: complete
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/ArknightsPatcher.app/Contents/MacOS/ArknightsPatcher"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+    dependencies:
+      - target: ArknightsPatcherMac
+      - package: IPAPatcherCore
+        product: IPAPatcherCore
 schemes:
   ArknightsPatcher:
     build:
@@ -123,7 +140,12 @@ schemes:
     build:
       targets:
         ArknightsPatcherMac: all
+        ArknightsPatcherMacTests: [test]
     run:
       config: Debug
+    test:
+      config: Debug
+      targets:
+        - ArknightsPatcherMacTests
     archive:
       config: Release

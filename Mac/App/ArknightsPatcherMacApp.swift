@@ -9,14 +9,31 @@ struct ArknightsPatcherMacApp: App {
         WindowGroup("方舟补丁工具") {
             MacRootView()
                 .environmentObject(kitHealth)
+                .environmentObject(appDelegate.coordinator)
                 .frame(minWidth: MacLayout.minWindowWidth, minHeight: MacLayout.minWindowHeight)
                 .task { kitHealth.startIfNeeded() }
         }
         .defaultSize(width: MacLayout.idealWindowWidth, height: MacLayout.idealWindowHeight)
         .windowResizability(.contentMinSize)
         .commands {
-            // 新建文档语义不适用；后续里程碑在此挂"选择 IPA"等命令。
-            CommandGroup(replacing: .newItem) {}
+            CommandGroup(replacing: .newItem) {
+                Button("选择砸壳 IPA…") {
+                    appDelegate.coordinator.chooseSource()
+                }
+                .keyboardShortcut("o", modifiers: .command)
+
+                Button("取消处理") {
+                    appDelegate.coordinator.cancel()
+                }
+                .keyboardShortcut(".", modifiers: .command)
+
+                Divider()
+
+                Button("在 Finder 中显示成品") {
+                    appDelegate.coordinator.revealOutput()
+                }
+                .keyboardShortcut("r", modifiers: [.command, .shift])
+            }
         }
     }
 }
