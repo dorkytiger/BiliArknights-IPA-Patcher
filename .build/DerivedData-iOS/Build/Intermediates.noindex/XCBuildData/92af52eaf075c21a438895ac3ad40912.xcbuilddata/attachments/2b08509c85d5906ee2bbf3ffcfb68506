@@ -1,0 +1,169 @@
+{
+  "" : {
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcher-primary.dia",
+    "emit-module-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcher-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcher-primary-emit-module.dia",
+    "pch" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcher-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcher-primary.swiftdeps"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/ArknightsPatcherApp.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcherApp.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcherApp.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcherApp.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcherApp.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcherApp.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcherApp.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcherApp.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ArknightsPatcherApp~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Models/PatchSessionState.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchSessionState.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchSessionState.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchSessionState.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchSessionState.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchSessionState.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchSessionState.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchSessionState.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchSessionState~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Services/PatchPipelineViewModel.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchPipelineViewModel.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchPipelineViewModel.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchPipelineViewModel.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchPipelineViewModel.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchPipelineViewModel.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchPipelineViewModel.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchPipelineViewModel.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchPipelineViewModel~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Services/TempWorkspaceManager.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/TempWorkspaceManager.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/TempWorkspaceManager.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/TempWorkspaceManager.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/TempWorkspaceManager.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/TempWorkspaceManager.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/TempWorkspaceManager.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/TempWorkspaceManager.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/TempWorkspaceManager~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/ExportReadyCard.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ExportReadyCard.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ExportReadyCard.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ExportReadyCard.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ExportReadyCard.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ExportReadyCard.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ExportReadyCard.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ExportReadyCard.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ExportReadyCard~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/HeroActionCard.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HeroActionCard.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HeroActionCard.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HeroActionCard.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HeroActionCard.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HeroActionCard.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HeroActionCard.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HeroActionCard.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HeroActionCard~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/HostMetadataCard.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HostMetadataCard.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HostMetadataCard.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HostMetadataCard.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HostMetadataCard.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HostMetadataCard.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HostMetadataCard.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HostMetadataCard.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/HostMetadataCard~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/MismatchListCard.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/MismatchListCard.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/MismatchListCard.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/MismatchListCard.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/MismatchListCard.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/MismatchListCard.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/MismatchListCard.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/MismatchListCard.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/MismatchListCard~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/PatchOptionsCard.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchOptionsCard.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchOptionsCard.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchOptionsCard.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchOptionsCard.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchOptionsCard.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchOptionsCard.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchOptionsCard.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PatchOptionsCard~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/PipelineProgressCard.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PipelineProgressCard.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PipelineProgressCard.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PipelineProgressCard.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PipelineProgressCard.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PipelineProgressCard.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PipelineProgressCard.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PipelineProgressCard.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/PipelineProgressCard~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/QuickGuideSheet.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/QuickGuideSheet.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/QuickGuideSheet.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/QuickGuideSheet.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/QuickGuideSheet.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/QuickGuideSheet.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/QuickGuideSheet.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/QuickGuideSheet.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/QuickGuideSheet~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/StorageStatusCard.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/StorageStatusCard.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/StorageStatusCard.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/StorageStatusCard.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/StorageStatusCard.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/StorageStatusCard.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/StorageStatusCard.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/StorageStatusCard.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/StorageStatusCard~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/ContentView.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ContentView.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ContentView.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ContentView.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/ContentView~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Design/AppTheme.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/AppTheme.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/AppTheme.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/AppTheme.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/AppTheme.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/AppTheme.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/AppTheme.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/AppTheme.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/AppTheme~partial.swiftmodule"
+  },
+  "/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Helpers/SystemDocumentExporter.swift" : {
+    "const-values" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/SystemDocumentExporter.swiftconstvalues",
+    "dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/SystemDocumentExporter.d",
+    "diagnostics" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/SystemDocumentExporter.dia",
+    "index-unit-output-path" : "/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/SystemDocumentExporter.o",
+    "llvm-bc" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/SystemDocumentExporter.bc",
+    "object" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/SystemDocumentExporter.o",
+    "swift-dependencies" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/SystemDocumentExporter.swiftdeps",
+    "swiftmodule" : "/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/Objects-normal/arm64/SystemDocumentExporter~partial.swiftmodule"
+  }
+}

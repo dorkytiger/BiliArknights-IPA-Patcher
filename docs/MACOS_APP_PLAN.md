@@ -242,7 +242,7 @@ Launching → VerifyingKit ─(失败)→ KitUnavailable（只读提示，禁止
       ├─ engine.openInputSession
       ├─ engine.inspectHost(session:)                                  → event(.hostIdentified)
       ├─ engine.matchCompatibility(...)                                → event(.matched | .incompatible)
-      ├─ ◆ 暂停：请求 UI 选择目标位置（continuation 挂起，等待用户决定）
+      │  （目标目录在开始前确定：默认上次使用目录或源文件所在目录，可在开始前更改）
       ├─ engine.applyPatch(...)                                        → event(.progress) × N
       └─ 产出 PatchOutcome.committed(result, destination)
       │
@@ -339,7 +339,7 @@ Launching → VerifyingKit ─(失败)→ KitUnavailable（只读提示，禁止
 | --- | --- |
 | 拖放 / 打开的文件是外部输入 | 只接受 `.ipa` 扩展名 + 文件存在 + 可读 + 大小 > 0；不做路径拼接进 shell |
 | 恶意 IPA（路径穿越条目、Zip64 炸弹） | 由 `Zip64Kit` 与引擎既有校验承担（`patchPathOutsideAppRoot` 等）；App 不额外加重写逻辑 |
-| 沙箱 | v1 启用 App Sandbox + `files.user-selected.read-write`；不做安全书签持久化（每次重选） |
+| 沙箱 | v1 **不启用** App Sandbox（例外已记录，见 ADR-004）：需要读写用户任意路径的 GB 级 IPA，且只做 ad-hoc 本地分发；Desktop/Documents/Downloads 首次访问由系统 TCC 弹窗授权 |
 | 签名 | 本地构建 ad-hoc 签名；分发需 Developer ID + 公证，写入 README |
 | 凭据 | 本工具不需要任何凭据、不联网；无 Keychain 使用 |
 | 日志泄漏 | 只记相对标识 |
@@ -415,14 +415,14 @@ CI（`.github/workflows/ci.yml`）：保持现有 `swift test` + 新增 macOS ta
 - 后果：无 2.8 GB 双份占用；但用户必须提前选目录。
 - 重估条件：需要"批量出包"时。
 
-### ADR-004：v1 启用 App Sandbox（用户选择文件读写）
+### ADR-004：v1 不启用 App Sandbox（已记录例外）
 
-- 状态：已采纳（可复议）
-- 背景：桌面规范要求权限最小化。
-- 决策：`com.apple.security.app-sandbox` + `files.user-selected.read-write`；不持久化书签。
-- 备选：不沙箱（简化，但不符合规范，且无法上架）。
-- 后果：拖放与面板获得的访问权在本次会话内有效；"记住上次目录"不可用。
-- 重估条件：用户要求记住目录 / 上架。
+- 状态：已采纳（例外需在发布说明中保留）
+- 背景：桌面规范优先要求平台沙箱。但本工具的核心动作是"读一个用户指定的 GB 级 IPA、往用户指定目录写一个 GB 级 IPA"，且 v1 只做 ad-hoc 本地分发、不进 Mac App Store。
+- 决策：不启用 App Sandbox。文件访问完全依赖系统 TCC（Desktop / Documents / Downloads 首次访问弹窗），不做安全书签。
+- 被否方案：沙箱 + 安全书签 + 沙箱内暂存再导出——需要在容器内多占 2.8 GB 并把成品再搬运一次，收益（本地上架无关）与成本失衡。
+- 后果：无沙箱隔离；分发到第三方时必须重新评估（公证 + 沙箱是上架前提）。
+- 重估条件：需要分发给他人 / 上架 / 引入网络能力。
 
 ---
 

@@ -3,6 +3,7 @@ options:
   bundleIdPrefix: com.biios
   deploymentTarget:
     iOS: "16.0"
+    macOS: "14.0"
   xcodeVersion: "27.2"
   createIntermediateGroups: true
 packages:
@@ -79,11 +80,49 @@ targets:
     dependencies:
       - package: IPAPatcherCore
         product: IPAPatcherCore
+  ArknightsPatcherMac:
+    type: application
+    platform: macOS
+    deploymentTarget: "14.0"
+    sources:
+      - path: Mac
+        excludes:
+          - "Resources/Info.plist"
+          - "**/.DS_Store"
+      - path: App/Views/Design
+        excludes:
+          - "**/.DS_Store"
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.biios.arknights-patcher.mac
+        PRODUCT_NAME: ArknightsPatcher
+        MARKETING_VERSION: "1.2.1"
+        CURRENT_PROJECT_VERSION: "1"
+        MACOSX_DEPLOYMENT_TARGET: "14.0"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        INFOPLIST_FILE: Mac/Resources/Info.plist
+        GENERATE_INFOPLIST_FILE: NO
+        CODE_SIGN_STYLE: Manual
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: YES
+        ENABLE_USER_SCRIPT_SANDBOXING: YES
+        SWIFT_STRICT_CONCURRENCY: complete
+    dependencies:
+      - package: IPAPatcherCore
+        product: IPAPatcherCore
 schemes:
   ArknightsPatcher:
     build:
       targets:
         ArknightsPatcher: all
+    run:
+      config: Debug
+    archive:
+      config: Release
+  ArknightsPatcherMac:
+    build:
+      targets:
+        ArknightsPatcherMac: all
     run:
       config: Debug
     archive:

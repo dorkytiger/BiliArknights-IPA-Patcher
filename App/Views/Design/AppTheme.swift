@@ -1,4 +1,7 @@
 import SwiftUI
+#if os(macOS)
+import AppKit
+#endif
 
 enum AppTheme {
     // Rhodes Island navy + Bilibili/tactical cyan palette echoing AppIcon.png
@@ -29,7 +32,7 @@ struct AppBackgroundView: View {
 
     var body: some View {
         ZStack(alignment: .top) {
-            Color(.systemGroupedBackground)
+            Color.appGroupedBackground
 
             LinearGradient(
                 colors: [
@@ -90,7 +93,7 @@ struct AppCardModifier: ViewModifier {
         content
             .background(
                 RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
-                    .fill(Color(.secondarySystemGroupedBackground))
+                    .fill(Color.appCardBackground)
                     .overlay(
                         RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
                             .strokeBorder(
@@ -212,3 +215,50 @@ struct AppSecondaryButtonStyle: ButtonStyle {
             .animation(.easeOut(duration: 0.14), value: configuration.isPressed)
     }
 }
+
+// MARK: - 跨平台语义色
+
+/// iOS 走 UIKit 语义色，macOS 走 AppKit 对等色。
+/// 目的：让同一套卡片/背景基元在两端都随系统外观（浅色/深色/强调色）自适应，而不是复制两套调色板。
+extension Color {
+    static var appGroupedBackground: Color {
+        #if os(macOS)
+        Color(nsColor: .windowBackgroundColor)
+        #else
+        Color(.systemGroupedBackground)
+        #endif
+    }
+
+    static var appCardBackground: Color {
+        #if os(macOS)
+        Color(nsColor: .controlBackgroundColor)
+        #else
+        Color(.secondarySystemGroupedBackground)
+        #endif
+    }
+
+    static var appTertiaryFill: Color {
+        #if os(macOS)
+        Color(nsColor: .quaternaryLabelColor).opacity(0.5)
+        #else
+        Color(.tertiarySystemFill)
+        #endif
+    }
+
+    static var appSeparator: Color {
+        #if os(macOS)
+        Color(nsColor: .separatorColor)
+        #else
+        Color(.separator)
+        #endif
+    }
+
+    static var appTertiaryLabel: Color {
+        #if os(macOS)
+        Color(nsColor: .tertiaryLabelColor)
+        #else
+        Color(.tertiaryLabel)
+        #endif
+    }
+}
+

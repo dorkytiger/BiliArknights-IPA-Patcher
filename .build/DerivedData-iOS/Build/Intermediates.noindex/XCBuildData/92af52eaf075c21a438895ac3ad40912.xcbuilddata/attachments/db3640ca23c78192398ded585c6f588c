@@ -1,0 +1,16 @@
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Design/AppTheme.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/ArknightsPatcherApp.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/ContentView.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/ExportReadyCard.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/HeroActionCard.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/HostMetadataCard.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/MismatchListCard.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/PatchOptionsCard.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Services/PatchPipelineViewModel.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Models/PatchSessionState.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/PipelineProgressCard.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/QuickGuideSheet.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Components/StorageStatusCard.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Views/Helpers/SystemDocumentExporter.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/App/Services/TempWorkspaceManager.swift
+/Users/warren/Documents/BiliArknights-IPA-Patcher/.build/DerivedData-iOS/Build/Intermediates.noindex/ArknightsPatcher.build/Debug-iphoneos/ArknightsPatcher.build/DerivedSources/GeneratedAssetSymbols.swift
