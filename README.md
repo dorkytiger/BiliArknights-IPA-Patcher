@@ -87,6 +87,12 @@ xcodebuild -project ArknightsPatcher.xcodeproj -scheme ArknightsPatcherMac \
 
 **使用**：拖入 IPA，或用「文件 → 选择砸壳 IPA…」（⌘O）选包 → 确认保存位置 → 等待十几秒 → 点「在 Finder 中显示」拿到 `Arknights-<版本>-b<构建>-bili-unsigned.ipa` → 用 SideStore 安装。
 
+<div align="center">
+  <img src="docs/assets/screenshot-macos.png" alt="macOS 版主界面" width="420" />
+  <br />
+  <sub>macOS 版：拖入砸壳 IPA → 选保存位置 → 十几秒出包 → Finder 定位成品</sub>
+</div>
+
 **说明**：App 为 ad-hoc 签名、未公证，首次打开若被 Gatekeeper 拦截请右键「打开」；打包全程离线。设计取舍、状态机与验收记录见 [docs/MACOS_APP_PLAN.md](docs/MACOS_APP_PLAN.md)。
 
 ---
